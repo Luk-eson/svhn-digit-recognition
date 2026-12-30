@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+
+# Dataset: large and for non-commercial use only, so it is not redistributed here
+data/*
+!data/README.md
+
+# Python and notebook leftovers
+__pycache__/
+.ipynb_checkpoints/
+
+# Secrets and editor settings
+.env
+.vscode/
